@@ -54,6 +54,7 @@ p{
     line-height: 1.9;
     margin-bottom: 60px;
     width: 100%;
+    text-align: justify;
 }
 a{
     text-decoration: none;
